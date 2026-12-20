@@ -32,4 +32,4 @@ python3 tools/build.py   # gcc が必要。data/comps.json を再生成（2コ�
 - `data/units.json`: 全94ユニットの特性・コスト・チームプランナーコード
 - `tools/search.c`: 枝刈り付き深さ優先探索（未発動特性の不足数から上限を見積もって打ち切り）
 
-アイコンは閲覧時に Community Dragon から読み込みます。読み込めない場合はユニット名で表示します。
+ユニット画像（`icons/`）は [Ray625/TFT_practice](https://github.com/Ray625/TFT_practice) から取得したものです。画像の権利は Riot Games に帰属します。

@@ -1,17 +1,5 @@
-const CDRAGON = "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/";
 const $ = id => document.getElementById(id);
-let UNITS = {}, DATA, ICONS = {};
-
-async function loadIcons() {
-  try {
-    const j = await (await fetch(CDRAGON + "v1/tftchampions-teamplanner.json")).json();
-    const list = j.TFTSet19 || Object.values(j).flat();
-    for (const c of list) {
-      if (!c.character_id || !c.squareIconPath) continue;
-      ICONS[c.character_id.toLowerCase()] = CDRAGON + c.squareIconPath.replace(/^\/lol-game-data\/assets\//i, "").toLowerCase();
-    }
-  } catch (e) { console.warn("icon load failed", e); }
-}
+let UNITS = {}, DATA;
 
 function unitEl(id, emblems, twoStar) {
   const u = UNITS[id];
@@ -19,13 +7,10 @@ function unitEl(id, emblems, twoStar) {
   d.className = "u";
   const icon = document.createElement("div");
   icon.className = "icon c" + u.cost;
-  const src = ICONS[u.characterId.toLowerCase()];
-  if (src) {
-    const img = new Image();
-    img.src = src; img.alt = u.ja;
-    img.onerror = () => { icon.textContent = u.ja.slice(0, 3); };
-    icon.appendChild(img);
-  } else icon.textContent = u.ja.slice(0, 3);
+  const img = new Image();
+  img.src = `icons/${id}.webp`; img.alt = u.ja;
+  img.onerror = () => { icon.textContent = u.ja.slice(0, 3); };
+  icon.appendChild(img);
   d.appendChild(icon);
   const em = emblems.filter(e => e.unit === id).map(e => e.emblem);
   if (em.length) { const b = document.createElement("span"); b.className = "badge"; b.textContent = em.join("+"); d.appendChild(b); }
@@ -78,7 +63,5 @@ function render() {
   embs.forEach(e => $("emblem").add(new Option(e, e)));
   ["scenario", "emblem"].forEach(id => $(id).onchange = render);
   $("unit").oninput = render;
-  render();
-  await loadIcons();
   render();
 })();
