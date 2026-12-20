@@ -1,0 +1,1073 @@
+{
+ "set": "TFTSet19",
+ "units": [
+  {
+   "id": "Elise",
+   "ja": "エリス",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "characterId": "TFT19_elise",
+   "plannerCode": "3fd"
+  },
+  {
+   "id": "Gnar",
+   "ja": "ナー",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_gnar",
+   "plannerCode": "402"
+  },
+  {
+   "id": "Katarina",
+   "ja": "カタリナ",
+   "cost": 1,
+   "traits": [
+    "Classical",
+    "Slayer"
+   ],
+   "characterId": "TFT19_katarina",
+   "plannerCode": "40c"
+  },
+  {
+   "id": "Kayn",
+   "ja": "ケイン",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "characterId": "TFT19_kayn",
+   "plannerCode": "40e"
+  },
+  {
+   "id": "Kennen",
+   "ja": "ケネン",
+   "cost": 1,
+   "traits": [
+    "True Damage",
+    "Bodyguard"
+   ],
+   "characterId": "TFT19_kennen",
+   "plannerCode": "40f"
+  },
+  {
+   "id": "Kobuko",
+   "ja": "コブコ",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Frontman"
+   ],
+   "characterId": "TFT19_kobuko",
+   "plannerCode": "410"
+  },
+  {
+   "id": "Lillia",
+   "ja": "リリア",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "Bodyguard"
+   ],
+   "characterId": "TFT19_lillia",
+   "plannerCode": "413"
+  },
+  {
+   "id": "Neeko",
+   "ja": "ニーコ",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "Encore",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_neeko",
+   "plannerCode": "41c"
+  },
+  {
+   "id": "Olaf",
+   "ja": "オラフ",
+   "cost": 1,
+   "traits": [
+    "Pentakill",
+    "Rock",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_olaf",
+   "plannerCode": "447"
+  },
+  {
+   "id": "Sett",
+   "ja": "セト",
+   "cost": 1,
+   "traits": [
+    "Heartsteel",
+    "Frontman"
+   ],
+   "characterId": "TFT19_sett",
+   "plannerCode": "428"
+  },
+  {
+   "id": "Taric",
+   "ja": "タリック",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_taric",
+   "plannerCode": "430"
+  },
+  {
+   "id": "Varus",
+   "ja": "ヴァルス",
+   "cost": 1,
+   "traits": [
+    "Rock",
+    "Encore"
+   ],
+   "characterId": "TFT19_varus",
+   "plannerCode": "436"
+  },
+  {
+   "id": "Yunara",
+   "ja": "ユナラ",
+   "cost": 1,
+   "traits": [
+    "Ionic Spark",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_yunara",
+   "plannerCode": "440"
+  },
+  {
+   "id": "Ziggs",
+   "ja": "ジグス",
+   "cost": 1,
+   "traits": [
+    "Hyperpop",
+    "Arcanist",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_ziggs",
+   "plannerCode": "444"
+  },
+  {
+   "id": "Zoe",
+   "ja": "ゾーイ",
+   "cost": 1,
+   "traits": [
+    "Beach Pop",
+    "Arcanist"
+   ],
+   "characterId": "TFT19_zoe",
+   "plannerCode": "445"
+  },
+  {
+   "id": "Annie",
+   "ja": "アニー",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Arcanist",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_annie",
+   "plannerCode": "3f0"
+  },
+  {
+   "id": "Ashe",
+   "ja": "アッシュ",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_ashe",
+   "plannerCode": "3f2"
+  },
+  {
+   "id": "Camille",
+   "ja": "カミール",
+   "cost": 2,
+   "traits": [
+    "Rock",
+    "Slayer"
+   ],
+   "characterId": "TFT19_camille",
+   "plannerCode": "3f8"
+  },
+  {
+   "id": "Ezreal",
+   "ja": "エズリアル",
+   "cost": 2,
+   "traits": [
+    "Heartsteel",
+    "Encore"
+   ],
+   "characterId": "TFT19_ezreal",
+   "plannerCode": "3ff"
+  },
+  {
+   "id": "Gragas",
+   "ja": "グラガス",
+   "cost": 2,
+   "traits": [
+    "K/DA",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_gragas",
+   "plannerCode": "403"
+  },
+  {
+   "id": "Illaoi",
+   "ja": "イラオイ",
+   "cost": 2,
+   "traits": [
+    "Illbeats",
+    "Frontman"
+   ],
+   "characterId": "TFT19_illaoi",
+   "plannerCode": "405"
+  },
+  {
+   "id": "Jax",
+   "ja": "ジャックス",
+   "cost": 2,
+   "traits": [
+    "EDM",
+    "Bodyguard",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_jax",
+   "plannerCode": "407"
+  },
+  {
+   "id": "Karthus",
+   "ja": "カーサス",
+   "cost": 2,
+   "traits": [
+    "Pentakill",
+    "Arcanist"
+   ],
+   "characterId": "TFT19_karthus",
+   "plannerCode": "40b"
+  },
+  {
+   "id": "Lucian",
+   "ja": "ルシアン",
+   "cost": 2,
+   "traits": [
+    "Jazz",
+    "Hitmaker",
+    "Encore"
+   ],
+   "characterId": "TFT19_lucian",
+   "plannerCode": "415"
+  },
+  {
+   "id": "Lulu",
+   "ja": "ルル",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_lulu",
+   "plannerCode": "416"
+  },
+  {
+   "id": "Lux",
+   "ja": "ラックス",
+   "cost": 2,
+   "traits": [
+    "Ionic Spark",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_lux",
+   "plannerCode": "417"
+  },
+  {
+   "id": "Nasus",
+   "ja": "ナサス",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Bodyguard"
+   ],
+   "characterId": "TFT19_nasus",
+   "plannerCode": "44a"
+  },
+  {
+   "id": "Qiyana",
+   "ja": "キヤナ",
+   "cost": 2,
+   "traits": [
+    "True Damage",
+    "Renegade"
+   ],
+   "characterId": "TFT19_qiyana",
+   "plannerCode": "421"
+  },
+  {
+   "id": "Renata",
+   "ja": "レナータ・グラスク",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_renataglasc",
+   "plannerCode": "423"
+  },
+  {
+   "id": "Renekton",
+   "ja": "レネクトン",
+   "cost": 2,
+   "traits": [
+    "Beach Pop",
+    "Frontman"
+   ],
+   "characterId": "TFT19_renekton",
+   "plannerCode": "424"
+  },
+  {
+   "id": "Samira",
+   "ja": "サミーラ",
+   "cost": 2,
+   "traits": [
+    "Classical",
+    "Renegade",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_samira",
+   "plannerCode": "425"
+  },
+  {
+   "id": "Seraphine",
+   "ja": "セラフィーン",
+   "cost": 2,
+   "traits": [
+    "Indie"
+   ],
+   "characterId": "TFT19_seraphine",
+   "plannerCode": "427"
+  },
+  {
+   "id": "Tristana",
+   "ja": "トリスターナ",
+   "cost": 2,
+   "traits": [
+    "Hyperpop",
+    "Hitmaker"
+   ],
+   "characterId": "TFT19_tristana",
+   "plannerCode": "434"
+  },
+  {
+   "id": "Amumu",
+   "ja": "アムム",
+   "cost": 3,
+   "traits": [
+    "Emo"
+   ],
+   "characterId": "TFT19_amumu",
+   "plannerCode": "3ef"
+  },
+  {
+   "id": "Bard",
+   "ja": "バード",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_bard",
+   "plannerCode": "3f4"
+  },
+  {
+   "id": "Braum",
+   "ja": "ブラウム",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_braum",
+   "plannerCode": "3f6"
+  },
+  {
+   "id": "Briar",
+   "ja": "ブライアー",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Slayer"
+   ],
+   "characterId": "TFT19_briar",
+   "plannerCode": "3f7"
+  },
+  {
+   "id": "Draven",
+   "ja": "ドレイヴン",
+   "cost": 3,
+   "traits": [
+    "Illbeats",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_draven",
+   "plannerCode": "3fa"
+  },
+  {
+   "id": "Ekko",
+   "ja": "エコー",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Juggernaut",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_ekko",
+   "plannerCode": "3fc"
+  },
+  {
+   "id": "Evelynn",
+   "ja": "イブリン",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "Renegade"
+   ],
+   "characterId": "TFT19_evelynn",
+   "plannerCode": "3fe"
+  },
+  {
+   "id": "Galio",
+   "ja": "ガリオ",
+   "cost": 3,
+   "traits": [
+    "Jazz",
+    "Frontman"
+   ],
+   "characterId": "TFT19_galio",
+   "plannerCode": "400"
+  },
+  {
+   "id": "KSante",
+   "ja": "カ・サンテ",
+   "cost": 3,
+   "traits": [
+    "Heartsteel",
+    "Bodyguard"
+   ],
+   "characterId": "TFT19_ksante",
+   "plannerCode": "411"
+  },
+  {
+   "id": "KaiSa",
+   "ja": "カイサ",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_kaisa",
+   "plannerCode": "40a"
+  },
+  {
+   "id": "Malzahar",
+   "ja": "マルザハール",
+   "cost": 3,
+   "traits": [
+    "Composer",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_malzahar",
+   "plannerCode": "418"
+  },
+  {
+   "id": "Senna",
+   "ja": "セナ",
+   "cost": 3,
+   "traits": [
+    "True Damage",
+    "Hitmaker"
+   ],
+   "characterId": "TFT19_senna",
+   "plannerCode": "426"
+  },
+  {
+   "id": "Swain",
+   "ja": "スウェイン",
+   "cost": 3,
+   "traits": [
+    "Rock",
+    "Arcanist",
+    "Frontman"
+   ],
+   "characterId": "TFT19_swain",
+   "plannerCode": "42d"
+  },
+  {
+   "id": "Syndra",
+   "ja": "シンドラ",
+   "cost": 3,
+   "traits": [
+    "Beach Pop",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_syndra",
+   "plannerCode": "42e"
+  },
+  {
+   "id": "Tibbers",
+   "ja": "ティバーズ",
+   "cost": 3,
+   "traits": [
+    "Ionic Spark",
+    "Bodyguard"
+   ],
+   "characterId": "TFT19_tibbers",
+   "plannerCode": "433"
+  },
+  {
+   "id": "Viego",
+   "ja": "ヴィエゴ",
+   "cost": 3,
+   "traits": [
+    "Pentakill",
+    "Slayer",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_viego",
+   "plannerCode": "439"
+  },
+  {
+   "id": "Ahri",
+   "ja": "アーリ",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_ahri",
+   "plannerCode": "3e9"
+  },
+  {
+   "id": "Alistar",
+   "ja": "アリスター",
+   "cost": 4,
+   "traits": [
+    "Country"
+   ],
+   "characterId": "TFT19_alistar",
+   "plannerCode": "3ed"
+  },
+  {
+   "id": "Alune",
+   "ja": "アルーン",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Manager",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_alune",
+   "plannerCode": "3ee"
+  },
+  {
+   "id": "Aurora",
+   "ja": "オーロラ",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Renegade"
+   ],
+   "characterId": "TFT19_aurora",
+   "plannerCode": "3f3"
+  },
+  {
+   "id": "Garen",
+   "ja": "ガレン",
+   "cost": 4,
+   "traits": [
+    "Synthwave",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_garen",
+   "plannerCode": "401"
+  },
+  {
+   "id": "Graves",
+   "ja": "グレイブス",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Renegade"
+   ],
+   "characterId": "TFT19_graves",
+   "plannerCode": "449"
+  },
+  {
+   "id": "Jhin",
+   "ja": "ジン",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Encore"
+   ],
+   "characterId": "TFT19_jhin",
+   "plannerCode": "408"
+  },
+  {
+   "id": "Jinx",
+   "ja": "ジンクス",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Hitmaker"
+   ],
+   "characterId": "TFT19_jinx",
+   "plannerCode": "409"
+  },
+  {
+   "id": "Kayle",
+   "ja": "ケイル",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_kayle",
+   "plannerCode": "40d"
+  },
+  {
+   "id": "Leona",
+   "ja": "レオナ",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "Bodyguard",
+    "Manager"
+   ],
+   "characterId": "TFT19_leona",
+   "plannerCode": "412"
+  },
+  {
+   "id": "Locke",
+   "ja": "ロック",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_locke",
+   "plannerCode": "414"
+  },
+  {
+   "id": "Mel",
+   "ja": "メル",
+   "cost": 4,
+   "traits": [
+    "R&B",
+    "Arcanist"
+   ],
+   "characterId": "TFT19_mel",
+   "plannerCode": "419"
+  },
+  {
+   "id": "Shyvana",
+   "ja": "シヴァーナ",
+   "cost": 4,
+   "traits": [
+    "Ionic Spark",
+    "Frontman"
+   ],
+   "characterId": "TFT19_shyvana",
+   "plannerCode": "429"
+  },
+  {
+   "id": "Thresh",
+   "ja": "スレッシュ",
+   "cost": 4,
+   "traits": [
+    "Classical",
+    "Frontman"
+   ],
+   "characterId": "TFT19_thresh",
+   "plannerCode": "432"
+  },
+  {
+   "id": "Vayne",
+   "ja": "ヴェイン",
+   "cost": 4,
+   "traits": [
+    "Rock",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_vayne",
+   "plannerCode": "437"
+  },
+  {
+   "id": "Wukong",
+   "ja": "ウーコン",
+   "cost": 4,
+   "traits": [
+    "Gu Feng"
+   ],
+   "characterId": "TFT19_wukong",
+   "plannerCode": "43b"
+  },
+  {
+   "id": "Xayah",
+   "ja": "ザヤ",
+   "cost": 4,
+   "traits": [
+    "Gu Feng",
+    "Hitmaker"
+   ],
+   "characterId": "TFT19_xayah",
+   "plannerCode": "43c"
+  },
+  {
+   "id": "Yasuo",
+   "ja": "ヤスオ",
+   "cost": 4,
+   "traits": [
+    "True Damage",
+    "Slayer"
+   ],
+   "characterId": "TFT19_yasuo",
+   "plannerCode": "43d"
+  },
+  {
+   "id": "Yone",
+   "ja": "ヨネ",
+   "cost": 4,
+   "traits": [
+    "Heartsteel",
+    "Slayer"
+   ],
+   "characterId": "TFT19_yone",
+   "plannerCode": "43e"
+  },
+  {
+   "id": "Yorick",
+   "ja": "ヨリック",
+   "cost": 4,
+   "traits": [
+    "Pentakill",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_yorick",
+   "plannerCode": "43f"
+  },
+  {
+   "id": "Yuumi",
+   "ja": "ユーミ",
+   "cost": 4,
+   "traits": [
+    "Illbeats",
+    "Encore"
+   ],
+   "characterId": "TFT19_yuumi",
+   "plannerCode": "441"
+  },
+  {
+   "id": "Zac",
+   "ja": "ザック",
+   "cost": 4,
+   "traits": [
+    "Beach Pop",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_zac",
+   "plannerCode": "442"
+  },
+  {
+   "id": "AkaliKDA",
+   "ja": "アカリ（K/DA）",
+   "cost": 5,
+   "traits": [
+    "K/DA"
+   ],
+   "characterId": "TFT19_akali_kda",
+   "plannerCode": "3ec"
+  },
+  {
+   "id": "AkaliTD",
+   "ja": "アカリ（True Damage）",
+   "cost": 5,
+   "traits": [
+    "True Damage",
+    "Freestyle"
+   ],
+   "characterId": "TFT19_akali_truedamage",
+   "plannerCode": "3ea"
+  },
+  {
+   "id": "Aphelios",
+   "ja": "アフェリオス",
+   "cost": 5,
+   "traits": [
+    "Heartsteel"
+   ],
+   "characterId": "TFT19_aphelios",
+   "plannerCode": "3f1"
+  },
+  {
+   "id": "DrMundo",
+   "ja": "ドクター・ムンド",
+   "cost": 5,
+   "traits": [
+    "Record Mogul",
+    "Manager"
+   ],
+   "characterId": "TFT19_drmundo",
+   "plannerCode": "3fb"
+  },
+  {
+   "id": "Gwen",
+   "ja": "グウェン",
+   "cost": 5,
+   "traits": [
+    "Ionic Spark",
+    "Melodic Heart"
+   ],
+   "characterId": "TFT19_gwen",
+   "plannerCode": "404"
+  },
+  {
+   "id": "Janna",
+   "ja": "ジャンナ",
+   "cost": 5,
+   "traits": [
+    "Gu Feng",
+    "Windblessed",
+    "Prodigy"
+   ],
+   "characterId": "TFT19_janna",
+   "plannerCode": "406"
+  },
+  {
+   "id": "LeeSin",
+   "ja": "リー・シン",
+   "cost": 5,
+   "traits": [
+    "Gu Feng"
+   ],
+   "characterId": "TFT19_leesin",
+   "plannerCode": "44f"
+  },
+  {
+   "id": "MissFortune",
+   "ja": "ミス・フォーチュン",
+   "cost": 5,
+   "traits": [
+    "8-Bit",
+    "Hitmaker"
+   ],
+   "characterId": "TFT19_missfortune",
+   "plannerCode": "41a"
+  },
+  {
+   "id": "Mordekaiser",
+   "ja": "モルデカイザー",
+   "cost": 5,
+   "traits": [
+    "Pentakill"
+   ],
+   "characterId": "TFT19_mordekaiser",
+   "plannerCode": "44b"
+  },
+  {
+   "id": "Nidalee",
+   "ja": "ニダリー",
+   "cost": 5,
+   "traits": [
+    "Mariachi",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_nidalee",
+   "plannerCode": "41d"
+  },
+  {
+   "id": "Nunu",
+   "ja": "ヌヌ＆ウィルンプ",
+   "cost": 5,
+   "traits": [
+    "Disco",
+    "Frontman"
+   ],
+   "characterId": "TFT19_nunu",
+   "plannerCode": "41e"
+  },
+  {
+   "id": "Pyke",
+   "ja": "パイク",
+   "cost": 5,
+   "traits": [
+    "Rock",
+    "Renegade"
+   ],
+   "characterId": "TFT19_pyke",
+   "plannerCode": "420"
+  },
+  {
+   "id": "Rell",
+   "ja": "レル",
+   "cost": 5,
+   "traits": [
+    "R&B",
+    "Beat Master"
+   ],
+   "characterId": "TFT19_rell",
+   "plannerCode": "422"
+  },
+  {
+   "id": "Taliyah",
+   "ja": "タリヤ",
+   "cost": 5,
+   "traits": [
+    "Beach Pop",
+    "Encore"
+   ],
+   "characterId": "TFT19_taliyah",
+   "plannerCode": "42f"
+  },
+  {
+   "id": "Teemo",
+   "ja": "ティーモ",
+   "cost": 5,
+   "traits": [
+    "Hyperpop",
+    "Hype Man"
+   ],
+   "characterId": "TFT19_teemo",
+   "plannerCode": "431"
+  },
+  {
+   "id": "TwistedFate",
+   "ja": "ツイステッド・フェイト",
+   "cost": 5,
+   "traits": [
+    "Tango",
+    "Trickshot"
+   ],
+   "characterId": "TFT19_twisted_fate",
+   "plannerCode": "435"
+  },
+  {
+   "id": "Vi",
+   "ja": "ヴァイ",
+   "cost": 5,
+   "traits": [
+    "EDM",
+    "Juggernaut"
+   ],
+   "characterId": "TFT19_vi",
+   "plannerCode": "438"
+  },
+  {
+   "id": "Vladimir",
+   "ja": "ウラジミール",
+   "cost": 5,
+   "traits": [
+    "Classical",
+    "Arcanist"
+   ],
+   "characterId": "TFT19_vladimir",
+   "plannerCode": "43a"
+  },
+  {
+   "id": "Zeri",
+   "ja": "ゼリ",
+   "cost": 5,
+   "traits": [
+    "Goth",
+    "Swiftstriker"
+   ],
+   "characterId": "TFT19_zeri",
+   "plannerCode": "443"
+  },
+  {
+   "id": "BaronNashor",
+   "ja": "バロン・ナッシャー",
+   "cost": 7,
+   "traits": [
+    "One Monster Band"
+   ],
+   "characterId": "TFT19_baronnashor",
+   "plannerCode": "3f5"
+  },
+  {
+   "id": "Rakan",
+   "ja": "ラカン",
+   "cost": 7,
+   "traits": [
+    "Boy Band",
+    "Choreographer"
+   ],
+   "characterId": "TFT19_rakan",
+   "plannerCode": "448"
+  },
+  {
+   "id": "Smeech",
+   "ja": "スミーチ",
+   "cost": 7,
+   "traits": [
+    "Jazz",
+    "Slayer"
+   ],
+   "characterId": "TFT19_smeech",
+   "plannerCode": "42a"
+  },
+  {
+   "id": "Sona",
+   "ja": "ソナ",
+   "cost": 7,
+   "traits": [
+    "Producer",
+    "Collab"
+   ],
+   "characterId": "TFT19_sona",
+   "plannerCode": "42c"
+  }
+ ],
+ "breakpoints": {
+  "Arcanist": 2,
+  "Bodyguard": 2,
+  "Choreographer": 2,
+  "Classical": 2,
+  "Encore": 2,
+  "Frontman": 2,
+  "Heartsteel": 1,
+  "Hitmaker": 2,
+  "Hyperpop": 2,
+  "Illbeats": 2,
+  "Jazz": 2,
+  "Juggernaut": 2,
+  "Manager": 2,
+  "Prodigy": 2,
+  "Renegade": 2,
+  "Slayer": 2,
+  "Swiftstriker": 2,
+  "Trickshot": 2,
+  "Gu Feng": 2,
+  "EDM": 2,
+  "Ionic Spark": 3,
+  "Pentakill": 3,
+  "Beach Pop": 3,
+  "True Damage": 3,
+  "Rock": 3,
+  "K/DA": 3,
+  "R&B": 1
+ },
+ "kdaNote": "K/DA counts total star level; assumed one 2-star unit so 2 K/DA units activate it"
+}
