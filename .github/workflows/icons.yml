@@ -1,0 +1,18 @@
+name: fetch-icons
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/icons.yml", "tools/fetch_icons.py"]
+permissions:
+  contents: write
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_icons.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add icons
+          git diff --cached --quiet || (git commit -m "Update unit icons" && git push)
